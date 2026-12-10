@@ -21,8 +21,8 @@ personal/    个人定制（项目路径、分支命名、业务约定），不�
 | `in-your-own-words` | 动手前用自己的话复述用户目标和问题，核对理解 | [pstack](https://github.com/cursor/plugins/tree/main/pstack)，MIT |
 | `bro` | 把上一条回复用大白话重说一遍，去黑话 | pstack，MIT |
 | `show-me-your-work` | 长任务留可审计的 TSV 决策日志，收尾时对照会话自审 + 跨模型复核 | pstack（已适配 DSH），MIT |
-| `pdf` | 读取、生成、审查 PDF，渲染后做版面检查 | [anthropics/skills](https://github.com/anthropics/skills)，Apache-2.0 |
-| `skill-creator` | 新建、改进、评测 skill | anthropics/skills，Apache-2.0 |
+| `pdf` | 读取、生成、审查 PDF，渲染后做版面检查 | 本机 Skills Manager 安装版，附 Apache-2.0 许可证 |
+| `skill-creator` | 新建、改进、评测 skill | 本机 AIO Coding Hub 安装版，附 Apache-2.0 许可证 |
 
 三个 pstack 技能的版权声明见各自目录；`surgical-development` 的第三方声明见其 `THIRD_PARTY_NOTICES.md`。
 
@@ -31,8 +31,8 @@ personal/    个人定制（项目路径、分支命名、业务约定），不�
 每个 skill 一个目录，入口都是 `SKILL.md`，符合 [Agent Skills](https://agentskills.io) 规范，可直接用 skills CLI 装：
 
 ```bash
-npx skills add <owner>/agent-playbook --skill surgical-development
-npx skills add <owner>/agent-playbook --skill in-your-own-words
+npx skills add changzh1yuan/agent-playbook --skill surgical-development
+npx skills add changzh1yuan/agent-playbook --skill in-your-own-words
 ```
 
 或者把 `skills/<name>` 软链/复制到 Agent 的技能目录（`~/.claude/skills`、`~/.dsh/skills`、`~/.agents/skills` 等）。

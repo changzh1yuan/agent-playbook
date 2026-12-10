@@ -23,10 +23,8 @@ It is not intended to force a fixed small-change workflow onto open-ended archit
 Install from GitHub into Codex skills:
 
 ```bash
-npx skills add changzh1yuan/surgical-development -g
+npx skills add changzh1yuan/agent-playbook --skill surgical-development -g
 ```
-
-Or ask Codex to install `changzh1yuan/surgical-development`.
 
 Invoke it explicitly with `$surgical-development`, or let Codex select it automatically for a matching task.
 
