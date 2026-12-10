@@ -1,0 +1,13 @@
+# 个人定制，不入库
+personal/
+
+# 系统 / 编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# 评测产物
+skills/*/evals/
+**/__pycache__/
+*.pyc
